@@ -11,6 +11,6 @@
 
 ## 2. Bề rộng nhỏ nhất để ba khối nằm gọn một hàng
 
-- **Bề rộng nhỏ nhất đo được (từ 768 px, kéo dần bằng chế độ thiết bị):** 71.2 px
+- **Bề rộng nhỏ nhất đo được (từ 768 px, kéo dần bằng chế độ thiết bị):** ~800px
 - **Giải thích vì sao số đó khác 768 px:**
   Vì 768px chỉ là mốc màn hình phổ biến, không dựa trên độ dài của nội dung của trang. Còn để 3 khối nằm gọn 1 hàng thì phụ thuộc vào tổng bề rộng thực tế của nội dung.
